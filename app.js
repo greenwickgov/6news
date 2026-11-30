@@ -86,6 +86,16 @@ function story(slug){
   setActive(a.category);
   document.title=a.title+' | 6NEWS Greenwick';
   const body=(a.sections||[]).map(([heading,paragraphs])=>`<section><h2>${esc(heading)}</h2>${(paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('');
+  const forecastTable=a.forecastTable;
+  const forecast=forecastTable?`<section class="forecast-table-block" aria-labelledby="forecast-table-title" style="margin:28px 0;padding:24px;border:1px solid #8296a54d;border-radius:22px">
+    <h2 id="forecast-table-title" style="margin:0 0 8px;font-size:24px">Westmarch election forecast</h2>
+    <p style="margin:0 0 22px;font-size:14px;opacity:.8">Three-party preferred · Projected seats</p>
+    <div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;min-width:340px;font-size:16px">
+      <caption style="caption-side:bottom;text-align:left;padding-top:18px;font-size:14px;line-height:1.6">6NEWS editorial projection, 30 November 2026. These figures are forecasts, not survey findings or counted votes. A majority requires 15 of 28 seats.</caption>
+      <thead><tr style="border-bottom:1px solid #8296a54d"><th scope="col" style="text-align:left;padding:12px 8px">Party</th><th scope="col" style="text-align:right;padding:12px 8px">3PP share</th><th scope="col" style="text-align:right;padding:12px 8px">Projected seats</th></tr></thead>
+      <tbody>${forecastTable.map(r=>`<tr style="border-bottom:1px solid #8296a54d"><th scope="row" style="text-align:left;padding:18px 8px"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${esc(r.color)};margin-right:9px"></span>${esc(r.party)}<div aria-hidden="true" style="height:6px;background:#8296a526;border-radius:6px;margin-top:12px"><div style="width:${Math.max(0,Math.min(100,Number(r.share)))}%;height:100%;border-radius:6px;background:${esc(r.color)}"></div></div></th><td style="text-align:right;padding:18px 8px;font-weight:700;font-variant-numeric:tabular-nums">${esc(r.share)}%</td><td style="text-align:right;padding:18px 8px;font-weight:700;font-variant-numeric:tabular-nums">${esc(r.seats)}</td></tr>`).join('')}</tbody>
+      <tfoot><tr style="border-top:2px solid #8296a54d"><th scope="row" style="text-align:left;padding:20px 8px">Teal–Liberal Coalition</th><td style="text-align:right;padding:20px 8px;font-weight:700">66%</td><td style="text-align:right;padding:20px 8px;font-weight:700">20 / 28</td></tr></tfoot>
+    </table></div></section>`:'';
   const media=(a.media||[]).map(m=>`<figure class="media-shot"><img src="${esc(m.src)}" alt="${esc(m.alt||'Censored image')}" loading="lazy" decoding="async"><figcaption>${esc(m.caption||'Image')}</figcaption></figure>`).join('');
   const related=all.filter(b=>b.slug!==a.slug).sort((x,y)=>Number(y.category===a.category)-Number(x.category===a.category)||String(y.date).localeCompare(String(x.date))).slice(0,3);
   main.innerHTML=`<div class="article-layout">
@@ -95,7 +105,7 @@ function story(slug){
       <h1>${esc(a.title)}</h1>
       <p class="deck">${esc(a.deck)}</p>
       <div class="authorbar"><strong>${esc(a.author)}</strong><span aria-hidden="true">·</span><time datetime="${esc(a.date)}">${formatDate(a.date)}</time><span aria-hidden="true">·</span><span>${esc(a.readingMinutes)} min read</span></div>
-      <figure class="hero"><img src="${esc(a.image)}" alt="${esc(a.imageAlt||a.title)}" fetchpriority="high"><figcaption>${esc(a.caption)}</figcaption></figure>
+      ${forecast || `<figure class="hero"><img src="${esc(a.image)}" alt="${esc(a.imageAlt||a.title)}" fetchpriority="high"><figcaption>${esc(a.caption)}</figcaption></figure>`}
       ${media?`<section class="media-gallery" aria-label="Article photo gallery"><h2>Images from the story</h2><div class="media-grid">${media}</div></section>`:''}
       <div class="article-body">${body}</div>
       <footer class="print-only print-source"><div class="print-source-title">6NEWS GREENWICK</div><div>Original article: <span class="print-url">${esc(location.origin+location.pathname+"?story="+encodeURIComponent(a.slug))}</span></div></footer><div class="story-end"><p>6NEWS Greenwick reporting. Additional details will be added to this article when available.</p>
