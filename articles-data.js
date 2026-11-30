@@ -1,5 +1,59 @@
 window.SIXNEWS_ARTICLES = [
   {
+    "id": 13,
+    "slug": "westmarch-election-2026-coalition-majority-forecast",
+    "category": "Politics",
+    "date": "2026-11-30",
+    "title": "Teal–Liberal Coalition tipped to win Westmarch majority in 6NEWS election forecast",
+    "deck": "The coalition is projected to secure 20 of Westmarch’s 28 seats, with Teal the larger partner. Labor faces a difficult path to the 15 seats needed to govern.",
+    "location": "Westmarch",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 3,
+    "image": "assets/westmarch-election-forecast.svg",
+    "imageAlt": "6NEWS Westmarch election forecast: three-party-preferred vote Teal 42%, Labor 34%, Liberal 24%; projected coalition 20 seats",
+    "caption": "6NEWS pre-election projection: Teal 42%, Labor 34% and Liberal 24% on a three-party-preferred basis. Forecast figures, not counted votes or a published voter survey.",
+    "sections": [
+      [
+        "Coalition favoured in the race to 15",
+        [
+          "The Teal–Liberal Coalition is favoured to win a majority in Westmarch’s 2026 state election, according to a pre-election projection prepared for 6NEWS coverage.",
+          "The central forecast puts Teal on 15 seats and Liberal on five, giving the coalition a combined 20 seats in the 28-member chamber. Labor is projected to win eight. A majority requires 15 seats.",
+          "A coalition range of 18 to 22 seats illustrates alternative outcomes around the central projection. It is an editorial scenario range, not a statistical confidence interval."
+        ]
+      ],
+      [
+        "Three-party contest puts Teal ahead",
+        [
+          "The three-party-preferred projection places Teal on 42 per cent, Labor on 34 per cent and Liberal on 24 per cent. These shares describe the vote after preferences from the other four parties have been distributed to the three remaining candidates.",
+          "Teal and Liberal together account for 66 per cent of the projected three-party vote. Their coalition total is useful for comparing the blocs, but voters are choosing individual candidates and the two parties remain separate on the ballot.",
+          "Foster Progressive, the Greens, Westmarch Socialists and Westmarch Republicans are included in the first-preference contest. They are not shown as separate parties in this three-party breakdown because their preferences have already been distributed."
+        ]
+      ],
+      [
+        "Preferences will decide individual seats",
+        [
+          "Westmarch uses preferential voting. A three-party-preferred result captures the count with three candidates remaining; the final elimination and transfer of preferences determines the winner between the last two candidates.",
+          "Statewide vote share does not translate directly into seats. The distribution of support across the 28 electorates and the order in which candidates are eliminated can change the outcome.",
+          "The forecast therefore points to a coalition advantage rather than an election result. No seats have been declared in this pre-election article."
+        ]
+      ],
+      [
+        "What this forecast measures",
+        [
+          "The figures in this article are editorial projections for Westmarch election coverage. They are not results from a published voter survey. No sample size, fieldwork dates, polling provider or survey margin of error is being claimed.",
+          "The projected seat totals and three-party vote shares are different measures: one estimates the composition of the chamber; the other describes the statewide preference contest."
+        ]
+      ],
+      [
+        "Follow Westmarch Decides",
+        [
+          "6NEWS Westmarch Decides results coverage begins on Tuesday 1 December at 6 pm AEST and runs through to 10 pm. The results page includes all 28 electorates, candidate-level first preferences and detailed preference distributions.",
+          "Readers can follow the count at greenwickgov.github.io/6news/westmarch/. This article is a pre-election forecast and will remain separate from the election-night count."
+        ]
+      ]
+    ]
+  },
+  {
     "slug": "ai-charter-debate-greenwick-micronational-legitimacy",
     "category": "Politics",
     "date": "2026-11-06",
