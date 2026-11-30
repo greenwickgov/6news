@@ -51,6 +51,26 @@ window.SIXNEWS_ARTICLES = [
           "Readers can follow the count at greenwickgov.github.io/6news/westmarch/. This article is a pre-election forecast and will remain separate from the election-night count."
         ]
       ]
+    ],
+    "forecastTable": [
+      {
+        "party": "Labor",
+        "share": 34,
+        "seats": 8,
+        "color": "#d53b50"
+      },
+      {
+        "party": "Teal",
+        "share": 42,
+        "seats": 15,
+        "color": "#008f91"
+      },
+      {
+        "party": "Liberal",
+        "share": 24,
+        "seats": 5,
+        "color": "#2863c7"
+      }
     ]
   },
   {
