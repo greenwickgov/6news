@@ -1,5 +1,159 @@
 window.SIXNEWS_ARTICLES = [
   {
+    "id": 14,
+    "slug": "westmarch-election-2026-coalition-wins-21-seats",
+    "category": "Politics",
+    "date": "2026-12-01",
+    "title": "Teal–Liberal Coalition wins Westmarch election with 21 seats as both leaders lose electorates",
+    "deck": "Teal wins 16 seats and Liberal five, delivering a majority in the 28-seat chamber. Labor finishes with seven, while Matilda Byrne is to become the new Teal leader.",
+    "location": "Westmarch",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 4,
+    "image": "assets/westmarch-election-2026-final.svg",
+    "imageAlt": "Final Westmarch election result: Teal 16 seats, Liberal 5, coalition 21 of 28; Labor 7",
+    "caption": "The Teal–Liberal Coalition has won 21 of Westmarch’s 28 seats. Fifteen seats are needed for a majority. Graphic: 6NEWS.",
+    "sections": [
+      [
+        "Coalition secures 21-seat majority",
+        [
+          "The Teal–Liberal Coalition has won Westmarch’s 2026 state election, securing 21 of the chamber’s 28 seats despite both coalition party leaders losing their electorates.",
+          "With counting complete, Teal holds 16 seats and Liberal five. Labor has won seven. Fifteen seats are required for a majority, meaning Teal also has enough members to command a majority in its own right.",
+          "The final result puts the coalition six seats above the majority threshold."
+        ]
+      ],
+      [
+        "Both coalition leaders lose their seats",
+        [
+          "Teal leader Clara Vance lost Alderbury Shire, where Labor leader Arthur Pendelton retained his seat with 57.5 per cent of the three-party-preferred vote. Vance received 21.9 per cent and Liberal candidate Liam O’Connor 20.6 per cent.",
+          "Liberal leader Samuel Brooks was defeated in Bramble Creek. Teal’s Grace Holloway won with 57.5 per cent of the three-party-preferred vote, ahead of Labor’s Mateo Silva on 23.0 per cent and Brooks on 19.5 per cent.",
+          "The defeats leave both coalition campaign leaders without a seat as their parties prepare to enter government."
+        ]
+      ],
+      [
+        "Matilda Byrne to lead Teal",
+        [
+          "Matilda Byrne is to become the new Teal leader following Vance’s defeat.",
+          "Byrne won Fallowfield with 60.4 per cent of the three-party-preferred vote. Liberal candidate Isaac Morales received 20.6 per cent and Labor’s Edward Pritchard 19.0 per cent.",
+          "A replacement Liberal leader and the timing of the next government’s formation have not been announced in the information provided for this report."
+        ]
+      ],
+      [
+        "Teal leads the primary vote",
+        [
+          "Teal received the largest statewide first-preference share at 28.7 per cent, followed by Labor on 24.0 per cent and Liberal on 22.4 per cent.",
+          "The coalition parties’ combined primary share was 51.1 per cent. The Greens received 8.1 per cent, Foster Progressive 6.9 per cent, Westmarch Socialists 5.4 per cent and Westmarch Republicans 4.5 per cent."
+        ]
+      ],
+      [
+        "Three-party-preferred result",
+        [
+          "After preferences were distributed to the three remaining parties in each electorate, Teal’s statewide share was 42.7 per cent, Labor’s 31.0 per cent and Liberal’s 26.3 per cent.",
+          "The coalition’s combined share at this stage was 69.0 per cent. That figure adds Teal and Liberal’s three-party-preferred shares; it is not a separate two-party-preferred result.",
+          "Three-party-preferred figures describe an intermediate preference stage. Individual seat winners are determined through the subsequent preference count."
+        ]
+      ],
+      [
+        "Labor retains seven electorates",
+        [
+          "Labor’s seven-seat result includes Pendelton’s victory in Alderbury Shire, alongside wins in Wattlewick, Paddockhurst, Drayton Moor, Greystone Marsh, Mulga Ward and Quarry Bank.",
+          "Across those electorates, Labor candidates each secured more than half of the three-party-preferred vote.",
+          "With all 28 electorates declared, attention now turns to the coalition’s leadership arrangements and the formation of Westmarch’s next government."
+        ]
+      ]
+    ],
+    "resultTables": [
+      {
+        "after": "Coalition secures 21-seat majority",
+        "title": "Final seat tally",
+        "headers": [
+          "Party / bloc",
+          "Seats"
+        ],
+        "rows": [
+          [
+            "Teal",
+            "16"
+          ],
+          [
+            "Liberal",
+            "5"
+          ],
+          [
+            "Labor",
+            "7"
+          ],
+          [
+            "Teal–Liberal Coalition (Teal + Liberal)",
+            "21 / 28"
+          ]
+        ],
+        "note": "The coalition row combines the two member parties; it is not an additional allocation. Majority: 15 seats."
+      },
+      {
+        "after": "Teal leads the primary vote",
+        "title": "Primary vote — first preferences",
+        "headers": [
+          "Party",
+          "Vote share"
+        ],
+        "rows": [
+          [
+            "Teal",
+            "28.7%"
+          ],
+          [
+            "Labor",
+            "24.0%"
+          ],
+          [
+            "Liberal",
+            "22.4%"
+          ],
+          [
+            "Greens",
+            "8.1%"
+          ],
+          [
+            "Foster Progressive",
+            "6.9%"
+          ],
+          [
+            "Westmarch Socialists",
+            "5.4%"
+          ],
+          [
+            "Westmarch Republicans",
+            "4.5%"
+          ]
+        ],
+        "note": "Percentages only. Teal–Liberal Coalition combined: 51.1%."
+      },
+      {
+        "after": "Three-party-preferred result",
+        "title": "Three-party-preferred vote",
+        "headers": [
+          "Party",
+          "Vote share"
+        ],
+        "rows": [
+          [
+            "Teal",
+            "42.7%"
+          ],
+          [
+            "Labor",
+            "31.0%"
+          ],
+          [
+            "Liberal",
+            "26.3%"
+          ]
+        ],
+        "note": "Teal–Liberal Coalition combined: 69.0%. This combined share is not a two-party-preferred result."
+      }
+    ]
+  },
+  {
     "id": 13,
     "slug": "westmarch-election-2026-coalition-majority-forecast",
     "category": "Politics",
