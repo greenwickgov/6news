@@ -85,7 +85,8 @@ function story(slug){
   if(!a){home();return}
   setActive(a.category);
   document.title=a.title+' | 6NEWS Greenwick';
-  const body=(a.sections||[]).map(([heading,paragraphs])=>`<section><h2>${esc(heading)}</h2>${(paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('');
+  const resultTable=t=>`<section class="election-result-table" style="margin:26px 0;padding:20px;border:1px solid #8296a54d;border-radius:20px"><h3 style="font-size:22px;margin:0 0 14px">${esc(t.title)}</h3><div style="overflow-x:auto"><table style="width:100%;min-width:280px;border-collapse:collapse;font-size:16px"><caption style="caption-side:bottom;text-align:left;font-size:14px;line-height:1.6;padding-top:14px">${esc(t.note||'')}</caption><thead><tr>${t.headers.map((h,i)=>`<th scope="col" style="text-align:${i?'right':'left'};padding:12px 8px;border-bottom:2px solid #8296a54d">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(row=>`<tr>${row.map((cell,i)=>i?`<td style="text-align:right;padding:14px 8px;border-bottom:1px solid #8296a54d;font-weight:700;font-variant-numeric:tabular-nums">${esc(cell)}</td>`:`<th scope="row" style="text-align:left;padding:14px 8px;border-bottom:1px solid #8296a54d">${esc(cell)}</th>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+  const body=(a.sections||[]).map(([heading,paragraphs])=>`<section><h2>${esc(heading)}</h2>${(paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${(a.resultTables||[]).filter(t=>t.after===heading).map(resultTable).join('')}</section>`).join('');
   const forecastTable=a.forecastTable;
   const forecast=forecastTable?`<section class="forecast-table-block" aria-labelledby="forecast-table-title" style="margin:28px 0;padding:24px;border:1px solid #8296a54d;border-radius:22px">
     <h2 id="forecast-table-title" style="margin:0 0 8px;font-size:24px">Westmarch election forecast</h2>
