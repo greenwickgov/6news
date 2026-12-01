@@ -1,5 +1,45 @@
 [
   {
+    "id": 17,
+    "slug": "sora-takahashi-liberal-leader-westmarch-deputy-premier-elect",
+    "category": "Politics",
+    "date": "2026-12-02",
+    "title": "Sora Takahashi chosen as Liberal leader and Westmarch Deputy Premier-elect",
+    "deck": "The Oakhaven representative will lead Liberal and serve as Deputy Premier-elect alongside Teal leader and Premier-elect Matilda Byrne following the coalition’s 21-seat victory.",
+    "location": "Westmarch",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 2,
+    "image": "assets/sora-takahashi-deputy-premier-elect.svg",
+    "imageAlt": "6NEWS announcement graphic: Sora Takahashi named Liberal leader and Westmarch Deputy Premier-elect",
+    "caption": "Sora Takahashi has been chosen as Liberal leader and Deputy Premier-elect of Westmarch. Graphic: 6NEWS.",
+    "sections": [
+      [
+        "New Liberal leader named",
+        [
+          "Sora Takahashi has been chosen as the new Liberal Party leader and Deputy Premier-elect of Westmarch following the Teal–Liberal Coalition’s state election victory.",
+          "The Oakhaven representative succeeds Samuel Brooks, who lost Bramble Creek at the election.",
+          "Takahashi will take the deputy role in the incoming government led by Teal leader and Premier-elect Matilda Byrne."
+        ]
+      ],
+      [
+        "Oakhaven victory",
+        [
+          "Takahashi won Oakhaven with 58.3 per cent of the three-party-preferred vote. Teal’s Adrian Vance received 23.7 per cent and Labor’s Natalie Brooks 18.0 per cent.",
+          "The result secured one of Liberal’s five seats in the 28-member chamber. Teal won 16 seats, giving the coalition a combined 21, while Labor finished with seven."
+        ]
+      ],
+      [
+        "Coalition leadership takes shape",
+        [
+          "The announcement identifies the incoming coalition’s senior leadership after both parties’ election campaign leaders lost their seats.",
+          "Byrne was named Teal leader and Premier-elect following Clara Vance’s defeat in Alderbury Shire. Brooks lost Bramble Creek to Teal’s Grace Holloway.",
+          "Details of Takahashi’s leadership selection process, additional ministerial responsibilities and the swearing-in timetable have not been announced in the information available for this report.",
+          "The titles Premier-elect and Deputy Premier-elect refer to the incoming leadership ahead of taking office."
+        ]
+      ]
+    ]
+  },
+  {
     "id": 16,
     "slug": "matilda-byrne-new-teal-leader-westmarch-premier-elect",
     "category": "Politics",
