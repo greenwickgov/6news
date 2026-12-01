@@ -1,5 +1,53 @@
 window.SIXNEWS_ARTICLES = [
   {
+    "id": 16,
+    "slug": "matilda-byrne-new-teal-leader-westmarch-premier-elect",
+    "category": "Politics",
+    "date": "2026-12-01",
+    "title": "Matilda Byrne named new Teal leader and Westmarch Premier-elect after coalition victory",
+    "deck": "The Fallowfield representative will lead Westmarch’s next government after the Teal–Liberal Coalition secured 21 of the state’s 28 seats.",
+    "location": "Westmarch",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 3,
+    "image": "assets/matilda-byrne-premier-elect.svg",
+    "imageAlt": "6NEWS announcement graphic naming Matilda Byrne as new Teal leader and Premier-elect of Westmarch",
+    "caption": "Matilda Byrne is Westmarch’s new Teal leader and Premier-elect following the coalition’s 21-seat election victory. Graphic: 6NEWS.",
+    "sections": [
+      [
+        "Byrne to lead Westmarch’s next government",
+        [
+          "Matilda Byrne has been named the new Teal leader and Premier-elect of Westmarch following the Teal–Liberal Coalition’s victory in the 2026 state election.",
+          "Byrne, who won Fallowfield, takes over the party leadership after outgoing leader Clara Vance lost her seat in Alderbury Shire.",
+          "The coalition secured 21 of the chamber’s 28 seats: 16 for Teal and five for Liberal. Labor finished with seven. Fifteen seats are required for a majority."
+        ]
+      ],
+      [
+        "Fallowfield victory gives Byrne a place in parliament",
+        [
+          "Byrne won Fallowfield with 60.4 per cent of the three-party-preferred vote, ahead of Liberal candidate Isaac Morales on 20.6 per cent and Labor’s Edward Pritchard on 19.0 per cent.",
+          "Her appointment puts an elected Teal representative at the head of the incoming government following the defeat of both coalition parties’ campaign leaders.",
+          "Vance lost Alderbury Shire to Labor leader Arthur Pendelton. Liberal leader Samuel Brooks was defeated in Bramble Creek, where Teal’s Grace Holloway won the seat."
+        ]
+      ],
+      [
+        "A clear parliamentary majority",
+        [
+          "Teal’s 16 seats give it a majority in its own right. Together with Liberal’s five members, the coalition holds three-quarters of the chamber.",
+          "The coalition parties received a combined 51.1 per cent of the statewide primary vote. Their combined three-party-preferred share was 69.0 per cent.",
+          "The three-party-preferred figure combines the two parties’ shares at that stage of counting; it is not a separate two-party-preferred result."
+        ]
+      ],
+      [
+        "Premier-elect ahead of government formation",
+        [
+          "Byrne is Premier-elect. Her swearing-in date and the membership of the incoming ministry have not been announced in the information available for this report.",
+          "Details of the leadership selection process and the arrangements for replacing Brooks as Liberal leader have also not been provided.",
+          "With counting complete and all 28 seats declared, the focus now shifts to the formation of Westmarch’s next government."
+        ]
+      ]
+    ]
+  },
+  {
     "id": 15,
     "slug": "daniel-harrow-seeks-teal-party-backing-silvershore",
     "category": "Politics",
