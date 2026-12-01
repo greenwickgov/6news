@@ -1,5 +1,42 @@
 [
   {
+    "id": 15,
+    "slug": "daniel-harrow-seeks-teal-party-backing-silvershore",
+    "category": "Politics",
+    "date": "2026-12-01",
+    "title": "Former Labor leader Daniel Harrow seeks Teal Party welcome in bid to replace Liam Smith",
+    "deck": "Harrow, who resigned his seat after Labor’s 2025 election defeat, is seeking a return to parliament through the Teal Party in Silvershore.",
+    "location": "Silvershore",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 2,
+    "image": "assets/daniel-harrow-silvershore.svg",
+    "imageAlt": "6NEWS political graphic: Daniel Harrow seeks Teal Party backing for Silvershore",
+    "caption": "Harrow is seeking a welcome into the Teal Party and the opportunity to replace Liam Smith in Silvershore. Graphic: 6NEWS.",
+    "sections": [
+      [
+        "Harrow seeks a return through Teal",
+        [
+          "Daniel Harrow, who led the Greenwick Labor Party into the 2025 election, has pledged to seek a welcome into the Teal Party in a bid to replace the late Silvershore MP Liam Smith.",
+          "The move places the former Labor leader’s proposed political return with a different party, following his departure from parliament after Labor’s election defeat."
+        ]
+      ],
+      [
+        "The resignation that followed Labor’s defeat",
+        [
+          "Before the 2025 election, Harrow pledged to leave his seat if Labor lost. Labor was defeated, and he followed through by resigning.",
+          "His new pledge concerns a return through the Teal Party rather than a return to parliament under the Labor banner."
+        ]
+      ],
+      [
+        "Silvershore after Liam Smith’s death",
+        [
+          "Smith represented Silvershore for the Teal Party and was killed earlier this year. Harrow is now seeking to replace him as the electorate’s representative.",
+          "Harrow’s pledge does not establish that the Teal Party has accepted him, selected him for Silvershore or that he has secured the seat. No party decision or timetable for filling the vacancy has been announced as part of the pledge."
+        ]
+      ]
+    ]
+  },
+  {
     "id": 14,
     "slug": "westmarch-election-2026-coalition-wins-21-seats",
     "category": "Politics",
