@@ -1,5 +1,52 @@
 [
   {
+    "id": 18,
+    "slug": "matilda-byrne-sworn-in-westmarch-premier",
+    "category": "Politics",
+    "date": "2026-12-03",
+    "title": "Matilda Byrne sworn in as Westmarch Premier",
+    "deck": "Byrne officially takes office alongside Deputy Premier Sora Takahashi following the Teal–Liberal Coalition’s 21-seat election victory.",
+    "location": "Westmarch",
+    "author": "6NEWS Political Desk",
+    "readingMinutes": 2,
+    "image": "assets/matilda-byrne-sworn-in-premier.svg",
+    "imageAlt": "Matilda Byrne sworn in as Westmarch Premier, alongside Deputy Premier Sora Takahashi",
+    "caption": "Matilda Byrne and Sora Takahashi have taken office as Premier and Deputy Premier of Westmarch. Graphic: 6NEWS.",
+    "sections": [
+      [
+        "Byrne officially takes office",
+        [
+          "Matilda Byrne has been sworn in as Premier of Westmarch, formally taking office after the Teal–Liberal Coalition’s victory in the state election.",
+          "The Teal leader took the oath at Government House, with members of parliament attending the ceremony. Liberal leader Sora Takahashi was also sworn in as Deputy Premier.",
+          "The ceremony marks the transition from Premier-elect to Premier for Byrne, who represents Fallowfield."
+        ]
+      ],
+      [
+        "New leadership arrives at Parliament House",
+        [
+          "Following the ceremony, Byrne and Takahashi left Government House together before arriving at Westmarch Parliament House.",
+          "Their appointments establish the coalition’s senior leadership after both parties selected new leaders following the election. Byrne succeeded Clara Vance as Teal leader, while Takahashi replaced Samuel Brooks as Liberal leader."
+        ]
+      ],
+      [
+        "Coalition holds 21 seats",
+        [
+          "The Teal–Liberal Coalition won 21 of the lower house’s 28 seats, comprising 16 Teal members and five Liberals. Labor holds the remaining seven seats.",
+          "Fifteen seats are required for a majority. Teal’s result gives it a majority in its own right, with the two parties governing together under the coalition arrangement.",
+          "Labor leader Arthur Pendelton retained Alderbury Shire, while Vance lost that electorate and Brooks was defeated in Bramble Creek."
+        ]
+      ],
+      [
+        "From Fallowfield to the premiership",
+        [
+          "Byrne won Fallowfield with 60.4 per cent of the three-party-preferred vote, ahead of Liberal candidate Isaac Morales on 20.6 per cent and Labor’s Edward Pritchard on 19.0 per cent.",
+          "Takahashi secured Oakhaven with 58.3 per cent of the three-party-preferred vote.",
+          "With the Premier and Deputy Premier now sworn in, the coalition has formally entered office."
+        ]
+      ]
+    ]
+  },
+  {
     "id": 17,
     "slug": "sora-takahashi-liberal-leader-westmarch-deputy-premier-elect",
     "category": "Politics",
